@@ -1,19 +1,19 @@
-# Cadence · Desktop beta 1.2.0
+# Cadence · Desktop beta 1.3.0
 
 Cadence transcribes interview questions and suggests responses using a résumé and recent conversation. [Explore Cadence and try the interactive example](https://cadence.buzzchat.site/).
 
-## Changes in 1.2.0
+## Changes in 1.3.0
 
-- The floating desktop session now has a resizable transcript and answer view, follow-up input, history navigation and copy buttons for individual answers and code.
-- Open Account to sign in with your web passkey. Link the desktop app with the single-use code within two minutes. Your account shares ten trial minutes across web and desktop. Personal keys are still supported.
-- Paste an invitation in Interview link, review the details and apply them alongside your résumé. Only Read screen sends a frame.
-- Hosted trial answers stream progressively. Speech detection uses a shorter pause. Timing varies with your connection, device and provider.
+- English draft captions appear as speech is recognized locally. The provider confirms each turn before automatic answers start streaming. Speed depends on your hardware and connection.
+- The floating toolbar includes Answer, Screenshot and Chat. Screenshot sends one frame from the selected source or, by default, the display containing the widget. Check the screen for private information first.
+- Use the transcript and answer panels side by side, review prior answers and copy individual code blocks.
+- Open Account to link your web trial with a one-time code. Web and desktop share ten free minutes.
 
 ## Downloads
 
-- [Windows x64 · ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.2.0-Windows-x64.zip)
-- [Mac Apple silicon · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.2.0-mac-arm64.zip)
-- [Mac Intel · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.2.0-mac-x64.zip)
+- [Windows x64 · ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.3.0-Windows-x64.zip)
+- [Mac Apple silicon · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.3.0-mac-arm64.zip)
+- [Mac Intel · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.3.0-mac-x64.zip)
 
 Extract the archive and keep the app with its supporting files. These beta builds have no verified publisher signature or Apple notarization. Windows passed application smoke tests. The Mac archives were cross-built with ad hoc signatures. Executable page hashes and archive integrity were checked. The previous beta had a CMS verification warning. This release has not been verified with Apple signing tools or launched on a Mac. Your operating system may block them.
 
@@ -24,7 +24,7 @@ Use Account to link your web trial, or select Key test for personal provider key
 ## SHA-256 checksums
 
 ```
-84f7cd7c389b89d6b512b0d8c2755e73e0da762e9402e3b3ffe9fb67d26acebb  Cadence-1.2.0-mac-arm64.zip
-c814e95318a708bfb9d9992b7b15afa411234307220391b68224bf2afa3c080a  Cadence-1.2.0-mac-x64.zip
-c2c314294ff991a7d4f4a81044b42ec14311b946b33f51830a8c291a3bbcc19e  Cadence-1.2.0-Windows-x64.zip
+9d81957e101332a0e036de2d8cdb689ef7c9870b00adb8595353a4985c0eee14  Cadence-1.3.0-mac-arm64.zip
+d04e09206b698a60ad8e0ab91738b4ebb14f7fcae9cb57bbd2c0b1e0dbb068fc  Cadence-1.3.0-mac-x64.zip
+b6088fd94d0b71212a03ad0a822014b3b51f3d0b83de371415b99f3404393d73  Cadence-1.3.0-Windows-x64.zip
 ```
