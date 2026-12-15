@@ -1,0 +1,45 @@
+name: Package public desktop release for macOS
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [arm64,x64]
+    steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Extract verified platform-independent application
+        run: |
+          curl -fsSL --retry 3 https://github.com/fredabila/cadence-downloads/releases/download/v1.0.0/Cadence-Windows-x64.zip -o desktop.zip
+          unzip -p desktop.zip Cadence-win32-x64/resources/app.asar > app.asar
+          echo 'e186a59f6805beaf2a43e82e077bfda07d96a7ed51496b15018df818550c91bd  app.asar' | shasum -a 256 -c -
+          npm init -y
+          npm install --ignore-scripts @electron/packager@20.3.1 @electron/asar@4
+      - name: Build and check app
+        run: |
+          node --input-type=module <<'JS'
+          import {packager} from '@electron/packager'
+          import {extractFile} from '@electron/asar'
+          import fs from 'node:fs'
+          fs.writeFileSync("logo.icns",extractFile("app.asar","brand/cadence.icns"))
+          const app=JSON.parse(extractFile("app.asar","package.json"))
+          fs.mkdirSync("desktop")
+          fs.writeFileSync("desktop/package.json",JSON.stringify(app))
+          const paths=await packager({dir:"desktop",name:"Cadence",out:"out",prebuiltAsar:process.cwd()+"/app.asar",icon:process.cwd()+"/logo.icns",appBundleId:"studio.cadence.interview",arch:"${{ matrix.arch }}",platform:"darwin",electronVersion:"45.7.0",extendInfo:{NSMicrophoneUsageDescription:"Transcribe your microphone when selected.",NSAudioCaptureUsageDescription:"Transcribe call audio when selected.",NSScreenCaptureUsageDescription:"Include the display you select with interview questions."}})
+          if(!paths.length)throw Error("Package failed")
+          JS
+          bundle="out/Cadence-darwin-${{ matrix.arch }}/Cadence.app"
+          codesign --force --deep --sign - "$bundle"
+          codesign --verify --deep --strict "$bundle"
+          ditto -c -k --keepParent "$bundle" Cadence-mac-${{ matrix.arch }}.zip
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Cadence-mac-${{ matrix.arch }}
+          path: Cadence-mac-*.zip
+          if-no-files-found: error
