@@ -1,9 +1,11 @@
-# Cadence · Desktop beta 1.4.1
+# Cadence · Desktop beta 1.5.0
 
 Cadence transcribes interview questions and suggests responses using a résumé and recent conversation. [Explore Cadence and try the interactive example](https://cadence.buzzchat.site/).
 
-## Changes in 1.4.1
+## Changes in 1.5.0
 
+- In automatic mode, web and linked desktop sessions start generating an answer on the same request that confirms the question. Microphone and system audio can be processed independently.
+- Optional opening lines appear while you wait for the first words of an answer. They are local text suggestions. You can turn them off.
 - Web, linked desktop and personal-key sessions use the same instructions for short, conversational replies. Follow-ups focus on new details, and coding answers separate the explanation from the copyable solution. Check any missing facts before using a draft.
 - Short introductory phrases can carry over to the next question when the interviewer pauses.
 - Noise suppression and voice detection run on the device before audio is sent. This reduces interference from fans and other steady sounds. Other people speaking nearby can still be picked up.
@@ -14,9 +16,9 @@ Cadence transcribes interview questions and suggests responses using a résumé 
 
 ## Downloads
 
-- [Windows x64 · ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.4.1-Windows-x64.zip)
-- [Mac Apple silicon · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.4.1-mac-arm64.zip)
-- [Mac Intel · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.4.1-mac-x64.zip)
+- [Windows x64 · ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.5.0-Windows-x64.zip)
+- [Mac Apple silicon · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.5.0-mac-arm64.zip)
+- [Mac Intel · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.5.0-mac-x64.zip)
 
 Extract the archive and keep the app with its supporting files. These beta builds have no verified publisher signature or Apple notarization. Windows passed application smoke tests. The Mac archives were cross-built with ad hoc signatures. Executable page hashes and archive integrity were checked. The previous beta had a CMS verification warning. This release has not been verified with Apple signing tools or launched on a Mac. Your operating system may block them.
 
@@ -27,7 +29,7 @@ Use Account to link your web trial, or select Key test for personal provider key
 ## SHA-256 checksums
 
 ```
-591885e7768652d1ade0e673fdc35d57f475b06615b81e894b895af313dcd0ae  Cadence-1.4.1-mac-arm64.zip
-1733c6d42b8e691f6a5b81a5c9dc0faf05bf16f41e5f8b3742b2236ef925878c  Cadence-1.4.1-mac-x64.zip
-2eb78a871684bc593d5dfa4568ffc6e1445fa8b468dde0ae094942008e795869  Cadence-1.4.1-Windows-x64.zip
+e7c1ca8a7f35cb9084632fbd48e9105400d2e6b415b1321b7737786b9f97522e  Cadence-1.5.0-mac-arm64.zip
+1975f9f10a503df09ced52756bead2d817f70c166967694a22ab379fff48fc62  Cadence-1.5.0-mac-x64.zip
+b1edac4c5be2081d7549567dc67d5997f70615a3be16abb9e9ccd838f53b772b  Cadence-1.5.0-Windows-x64.zip
 ```
