@@ -1,18 +1,18 @@
-# Cadence · Desktop beta 1.5.3
+# Cadence · Desktop beta 1.6.0
 
 Cadence transcribes interview questions and suggests responses using a résumé and recent conversation. [Explore Cadence and try the interactive example](https://cadence.buzzchat.site/).
 
-## Changes in 1.5.3
+## Changes in 1.6.0
 
-- Pause freezes the Studio and widget clocks. Web and linked desktop sessions stop renewing time and return the unused reservation when the server confirms.
-- Resume continues the session with a fresh time reservation. If offline, the last outstanding reservation expires automatically.
-- Hold keeps the current answer in view while listening and billing continue. Release restores automatic navigation.
+- Install this version once to receive signed app updates on restart. Check Settings for updates. Changes to Electron still require a full download.
+- Linked accounts can save reviewed CV text and restore it on other devices. Clear the CV and save to remove the account copy.
+- Longer interviewer pauses, interview-wide context selection and highlighted follow-ups help keep the current reply readable. Turn on Natural speech for occasional conversational fillers.
 
 ## Downloads
 
-- [Windows x64 · ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.5.3-Windows-x64.zip)
-- [Mac Apple silicon · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.5.3-mac-arm64.zip)
-- [Mac Intel · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.5.3-mac-x64.zip)
+- [Windows x64 · ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.6.0-Windows-x64.zip)
+- [Mac Apple silicon · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.6.0-mac-arm64.zip)
+- [Mac Intel · experimental ZIP](https://h23abaixvobsygoa.public.blob.vercel-storage.com/Cadence-1.6.0-mac-x64.zip)
 
 Extract the archive and keep the app with its supporting files. These beta builds have no verified publisher signature or Apple notarization. Windows passed application smoke tests. The Mac archives were cross-built with ad hoc signatures. Executable page hashes and archive integrity were checked. This release has not been verified with Apple signing tools or launched on a Mac. Your operating system may block them.
 
@@ -23,7 +23,7 @@ Use Profile to link your web trial, or open Settings for personal provider keys.
 ## SHA-256 checksums
 
 ```
-058a89aed991dca147054cb4b419572da5c3668d3cc05c185e19c0f85be461dc  Cadence-1.5.3-mac-arm64.zip
-a9192c2236e9b0490de237413f84b2b8d3ae8875b040227b1cdac45b9b4196e3  Cadence-1.5.3-mac-x64.zip
-22d6abba765fd75ea0abc3f0a6e3363300cfe0074caefde0689f4325a690fdfc  Cadence-1.5.3-Windows-x64.zip
+63613dafb0bb452c4ab3209084d7dc3afa46e08d10d756959d067c9684ac6386  Cadence-1.6.0-mac-arm64.zip
+09cfaa2aa2d2ac5b0f1855965361b8a8a2f682232206682d7d7fd349849f59f8  Cadence-1.6.0-mac-x64.zip
+d30d4286a62a8e8cdaf8a7a9e5f54c875a63360691d1883783aa338490eaa974  Cadence-1.6.0-Windows-x64.zip
 ```
